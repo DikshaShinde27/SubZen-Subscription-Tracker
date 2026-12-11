@@ -56,12 +56,11 @@ function App() {
   const [notice, setNotice] = useState("");
 
   async function loadSubscriptions() {
-    setLoading(true);
-    setError("");
     try {
       const response = await fetch(`${API}/subscriptions`);
       if (!response.ok) throw new Error("Could not load subscriptions.");
       const data = await response.json();
+      setError("");
       setSubscriptions(data);
     } catch {
       setError("Can't connect to the backend. Make sure FastAPI is running on port 8000.");
@@ -71,7 +70,35 @@ function App() {
   }
 
   useEffect(() => {
-    loadSubscriptions();
+    let cancelled = false;
+
+    fetch(`${API}/subscriptions`)
+      .then(response => {
+        if (!response.ok) {
+          throw new Error("Could not load subscriptions.");
+        }
+        return response.json();
+      })
+      .then(data => {
+        if (!cancelled) {
+          setError("");
+          setSubscriptions(data);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setError("Can't connect to the backend. Make sure FastAPI is running on port 8000.");
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setLoading(false);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   const monthlyTotal = subscriptions.reduce((sum, item) => sum + monthlyCost(item), 0);
