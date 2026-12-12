@@ -201,3 +201,145 @@ h1 { font:800 29px Manrope,sans-serif; letter-spacing:-1px; margin:10px 0 7px; c
   .panel-footer { padding:11px 13px; font-size:8px; }
   .app-footer { gap:12px; flex-wrap:wrap; }
 }
+
+
+/* SubZen visual refresh: warm ivory + forest green */
+:root {
+  color: #20352c;
+  background: #f5f6f0;
+}
+body { background: #f5f6f0; color: #20352c; }
+.sidebar {
+  background: #173b30;
+  border-right: 1px solid #21483b;
+  box-shadow: 8px 0 30px #173b300b;
+}
+.brand { color: #fbfcf7; }
+.brand > span > span { color: #a9c8a9; }
+.brand-mark { background: #d4e6cf; color: #173b30; border-radius: 12px; }
+.workspace-label { color: #9ab5a5; }
+.nav-item { color: #c0d0c5; border-radius: 11px; transition: background .2s, color .2s, transform .2s; }
+.nav-item.active { background: #2b5948; color: #f4f8ed; box-shadow: inset 3px 0 #c3d9ad; }
+.nav-item:hover { background: #244d3e; color: #fff; transform: translateX(2px); }
+.upgrade-card { background: #214b3c; border: 1px solid #37634e; color: #f7faef; }
+.upgrade-icon { color: #c3d9ad; }
+.upgrade-card p { color: #c0d2c4; }
+.profile { border-color: #365849; }
+.profile strong { color: #f7faef; }
+.profile small { color: #b0c5b7; }
+.profile > svg { color: #b0c5b7; }
+.avatar,.top-avatar { background: #dce9d3; color: #214b3c; }
+.main-content { color: #24392f; }
+.topbar { border-color: #e5e9df; }
+.breadcrumb { color: #7f8d82; }
+.today-label { color: #7f8d82; }
+.icon-button { color: #61766a; }
+.page-heading { padding-top: 42px; }
+.eyebrow { color: #62846b; }
+.eyebrow-dot { background: #7da77d; }
+h1 { color: #20382d; letter-spacing: -1.15px; }
+.subtitle { color: #7e8b80; }
+.primary-button {
+  border-radius: 10px;
+  background: #245b43;
+  box-shadow: 0 5px 14px #245b4326;
+}
+.primary-button:hover { background: #194a36; }
+.notice { background: #e8f2e5; color: #38694a; }
+.error-banner { background: #fff0ed; }
+.stat-card,.panel {
+  border: 1px solid #e7eade;
+  border-radius: 16px;
+  box-shadow: 0 7px 24px #3045320a;
+}
+.stat-card { background: #fffefa; padding: 19px 20px 17px; }
+.stat-card.featured {
+  background: linear-gradient(135deg, #245b43 0%, #173e30 100%);
+  border-color: #245b43;
+  box-shadow: 0 9px 24px #245b4324;
+}
+.stat-top { color: #7c8b7f; }
+.featured .stat-top { color: #dce9d8; }
+.stat-icon { color: #245b43; background: #e9f1e5; border-radius: 11px; }
+.stat-icon.lavender { color: #66866a; background: #edf2e8; }
+.stat-icon.peach { color: #b77b4c; background: #fbf0e4; }
+.stat-icon.mint { color: #3f8b70; background: #e8f3ed; }
+.stat-value { color: #243b30; }
+.featured .stat-value { color: #fffefa; }
+.stat-foot { color: #98a397; }
+.featured .stat-foot { color: #d4e4d2; }
+.mini-dot { background: #8eae83; }
+.content-grid { gap: 19px; }
+.panel-heading { padding: 22px 22px 16px; }
+.panel-heading h2 { color: #263d31; }
+.panel-heading p { color: #89968a; }
+.text-button,.view-link { color: #386d4e; }
+.search-box,.toolbar select { border-color: #e4e9df; border-radius: 9px; background: #fffefa; }
+.search-box:focus-within { border-color: #8eae83; box-shadow: 0 0 0 3px #8eae831c; }
+.search-box input { color: #2e4437; }
+.subscription-row { border-color: #edf0e9; transition: background .18s; }
+.subscription-row:hover { background: #fafbf6; }
+.service-icon { border-radius: 12px; }
+.service-icon.purple { background: #eaf1e4; color: #4f7955; }
+.service-icon.pink { background: #f8edf0; color: #b66f83; }
+.service-icon.blue { background: #edf2f5; color: #66859a; }
+.service-icon.orange { background: #fbf0e5; color: #b77b4c; }
+.service-icon.green { background: #e8f3eb; color: #4f8a62; }
+.service-info > strong,.service-price strong,.renewal-info strong { color: #2e4437; }
+.category-tag { border-radius: 6px; }
+.category-tag.purple { background: #edf3e8; color: #557b59; }
+.category-tag.pink { background: #f9edf0; color: #ad6e80; }
+.category-tag.blue { background: #eef3f6; color: #638298; }
+.category-tag.orange { background: #fbf1e7; color: #ad7951; }
+.category-tag.green { background: #eaf3eb; color: #548361; }
+.category-tag.gray { background: #f0f1ed; color: #788176; }
+.row-actions button { border-radius: 8px; }
+.row-actions button:hover { background: #eaf1e5; color: #245b43; }
+.panel-footer { border-color: #edf0e9; }
+.panel-footer span:last-child { color: #568365; }
+.empty-icon { background: #eaf1e5; color: #4d7954; border-radius: 16px; }
+.empty-state h3 { color: #304638; }
+.heading-icon { color: #63886a; }
+.renewal-item { border-color: #edf0e9; }
+.date-tile { background: #eaf1e5; color: #356748; border-radius: 10px; }
+.renewal-name strong,.renewal-amount { color: #344a3b; }
+.view-link { border-color: #edf0e9; }
+.tip-card {
+  background: linear-gradient(145deg, #244f3d 0%, #17382d 100%);
+  border: 1px solid #2e6048;
+  border-radius: 16px;
+}
+.tip-spark { color: #d1e3bc; }
+.tip-label { color: #c4d9b2; }
+.tip-card p { color: #d2dfd2; }
+.tip-decoration { color: #ffffff0d; }
+.app-footer { color: #89968a; }
+.app-footer b { color: #628b68; }
+.modal-backdrop { background: #12271fc4; backdrop-filter: blur(5px); }
+.modal {
+  border: 1px solid #e6ebdf;
+  border-radius: 19px;
+  box-shadow: 0 24px 80px #10251c40;
+}
+.modal-header h2 { color: #263d31; }
+.modal-header p { color: #829083; }
+.close-button { background: #edf2e9; color: #4f6b55; }
+.modal label { color: #506657; }
+.modal input,.modal select,.modal textarea {
+  border-color: #e2e9de;
+  border-radius: 9px;
+  color: #2e4437;
+  background: #fffefa;
+}
+.modal input:focus,.modal select:focus,.modal textarea:focus {
+  border-color: #83a77c;
+  box-shadow: 0 0 0 3px #83a77c20;
+}
+.secondary-button { border-color: #e0e7dc; color: #58705e; border-radius: 9px; }
+.secondary-button:hover { background: #f4f7f0; }
+@media (max-width: 700px) {
+  .sidebar { background: #173b30; }
+  .nav-item.active { background: #2b5948; }
+  .main-content { padding: 0 13px; }
+  .stat-card { border-radius: 13px; }
+}
